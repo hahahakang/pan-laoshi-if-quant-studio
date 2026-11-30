@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "api_base": "https://installations-carter-lovely-news.trycloudflare.com/",
-  "updated_at": "2026-11-16T03:37:37.034932+00:00",
+  "api_base": "https://api.trycloudflare.com/",
+  "updated_at": "2026-11-30T01:29:13.497780+00:00",
   "transport": "trycloudflare_quick_tunnel"
 }
